@@ -2,7 +2,18 @@
 
 **Penetration testing & threat detection** · Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/zeshan-ali-265aa4403)
 
-I’m looking for a cybersecurity internship with a focus on penetration testing. My Hack The Box labs led me to a question I explore in my Python projects. **What evidence does an attack leave behind?**
+I study penetration testing through Hack The Box and build Python tools for security reviews. My projects cover access decisions, session expiry and the evidence needed to close a finding.
+
+## [Security assessment labs](https://github.com/zeshanalioffical00-lab/security-assessment-labs)
+
+Four offline Python projects with synthetic data and [22 automated tests](https://github.com/zeshanalioffical00-lab/security-assessment-labs/blob/main/test_labs.py).
+
+| Project | What the demo shows |
+| --- | --- |
+| [API authorization](https://github.com/zeshanalioffical00-lab/security-assessment-labs/blob/main/access.py) | 192 decisions across roles, tenants and report states |
+| [Session lifecycle](https://github.com/zeshanalioffical00-lab/security-assessment-labs/blob/main/sessions.py) | How rotation, resets and expiry affect two devices |
+| [Cloud storage policy](https://github.com/zeshanalioffical00-lab/security-assessment-labs/blob/main/storage.py) | When missing evidence blocks a release |
+| [Control evidence review](https://github.com/zeshanalioffical00-lab/security-assessment-labs/blob/main/evidence.py) | How to flag stale or conflicting observations |
 
 ## Penetration testing
 
