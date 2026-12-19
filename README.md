@@ -2,7 +2,7 @@
 
 **Penetration testing & threat detection** · Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/zeshan-ali-265aa4403)
 
-I study penetration testing through Hack The Box and build Python tools for security reviews. My projects cover access decisions, session expiry and the evidence needed to close a finding.
+I practise penetration testing on TryHackMe and Hack The Box Academy. I use Python to analyse security logs and build tools for security reviews. My projects cover access decisions, session expiry and the evidence needed to close a finding.
 
 ## [Security assessment labs](https://github.com/zeshanalioffical00-lab/security-assessment-labs)
 
@@ -40,7 +40,8 @@ Start with the **SSH investigation**. My Python analyzer traces an intrusion thr
 ## Training and tools
 
 - **Certificate** · Google Cybersecurity Professional Certificate
-- **Hands-on training** · Hack The Box Academy and TryHackMe Pre Security
+- **TryHackMe** · 66 labs completed, including the Pre Security path. I continue to practise in new labs.
+- **Research and writing** · My undergraduate research on AI literacy involved survey design, quantitative data analysis and reporting findings.
 - **Tools and frameworks** · Python, Linux, Splunk SPL, Sysmon, Sigma and MITRE ATT&CK
 
 [Explore my full cybersecurity portfolio →](https://github.com/zeshanalioffical00-lab/cybersecurity-portfolio)
