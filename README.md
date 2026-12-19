@@ -10,6 +10,10 @@ I’m looking for a cybersecurity internship with a focus on penetration testing
 
 I completed all 28 modules and documented my lab work on web application security, privilege escalation, Active Directory and reporting. This portfolio covers my preparation for the CPTS exam.
 
+[**Pentest Retest Tracker**](https://github.com/zeshanalioffical00-lab/pentest-retest-tracker) · Python
+
+Compare two assessment reports to see which issues were fixed, reopened or left untested. [View the sample report](https://github.com/zeshanalioffical00-lab/pentest-retest-tracker/blob/main/report.txt).
+
 ## Security investigations
 
 Start with the **SSH investigation**. My Python analyzer traces an intrusion through Linux authentication logs. The Sigma rules show how to turn those observations into alerts.
