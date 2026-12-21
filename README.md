@@ -40,7 +40,7 @@ Start with the **SSH investigation**. My Python analyzer traces an intrusion thr
 ## Training and tools
 
 - **Certificate** · Google Cybersecurity Professional Certificate
-- **TryHackMe** · 66 labs completed, including the Pre Security path. I continue to practise in new labs.
+- **TryHackMe** · 70+ labs completed, including the Pre Security path. I continue to practise in new labs.
 - **Research and writing** · My undergraduate research on AI literacy involved survey design, quantitative data analysis and reporting findings.
 - **Tools and frameworks** · Python, Linux, Splunk SPL, Sysmon, Sigma and MITRE ATT&CK
 
