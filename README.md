@@ -40,6 +40,7 @@ Start with the **SSH investigation**. My Python analyzer traces an intrusion thr
 ## Training and tools
 
 - **Certificate** · Google Cybersecurity Professional Certificate
+- **[Artificial Intelligence Using Python](https://github.com/zeshanalioffical00-lab/zeshanalioffical00-lab/blob/main/Zeshan_Ali_DigiSkills_Artificial_Intelligence_Using_Python.pdf)** · DigiSkills Training Program · July 2026
 - **TryHackMe** · 70+ labs completed, including the Pre Security path. I continue to practise in new labs.
 - **Research and writing** · My undergraduate research on AI literacy involved survey design, quantitative data analysis and reporting findings.
 - **Tools and frameworks** · Python, Linux, Splunk SPL, Sysmon, Sigma and MITRE ATT&CK
